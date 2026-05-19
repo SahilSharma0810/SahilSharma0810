@@ -51,10 +51,17 @@ I like building ideas all the way from rough prototype to usable product. Most o
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SahilSharma0810&show_icons=true&theme=tokyonight&hide_border=true" alt="Sahil's GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SahilSharma0810&layout=compact&theme=tokyonight&hide_border=true" alt="Sahil's top languages" />
+![Public repositories](https://img.shields.io/badge/Public%20repos-8-2563eb?style=flat-square&logo=github)
+![Recent stack](https://img.shields.io/badge/Recent%20stack-Python%20%7C%20TypeScript%20%7C%20JavaScript-111827?style=flat-square)
+![Live projects](https://img.shields.io/badge/Live%20projects-Render%20%7C%20Vercel-16a34a?style=flat-square)
 
 </div>
+
+| Snapshot | Detail |
+| --- | --- |
+| Public repositories | 8 |
+| Recent languages | Python, TypeScript, JavaScript |
+| Recent live work | [sift](https://sift-f67h.onrender.com/), [interactive-tutorials](https://interactive-tutorials-seven.vercel.app) |
 
 ## Connect
 
